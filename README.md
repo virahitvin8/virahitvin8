@@ -1,72 +1,236 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0F766E,100:0284C7&height=190&section=header&text=N.%20Akshit%20Vinay&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Geospatial%20Data%20Analyst%20%C2%B7%20Remote%20Sensing%20%26%20GIS%20%C2%B7%20Precision%20Agriculture&descAlignY=62&descSize=16&animation=fadeIn" alt="N. Akshit Vinay Header" width="100%"/>
+  <img src="assets/hero-banner.svg" alt="N. Akshit Vinay — Geospatial Data Analyst, Remote Sensing & GIS, Precision Agriculture" width="100%"/>
 </div>
 
 <p align="center">
-  <a href="https://virahitvin8.github.io"><img src="https://img.shields.io/badge/Portfolio-virahitvin8.github.io-0F766E?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://sevagis.dpdns.org"><img src="https://img.shields.io/badge/Live%20App-SEVA.GIS-0284C7?style=for-the-badge&logo=leaflet&logoColor=white" alt="SEVA.GIS"/></a>
+  <a href="https://virahitvin8.github.io"><img src="https://img.shields.io/badge/Portfolio-virahitvin8.github.io-0F766E?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio Website"/></a>
+  <a href="https://sevagis.dpdns.org"><img src="https://img.shields.io/badge/Live%20WebGIS-SEVA.GIS-0284C7?style=for-the-badge&logo=leaflet&logoColor=white" alt="SEVA.GIS"/></a>
+  <a href="https://virahitvin8.github.io/nellore-health-gis/"><img src="https://img.shields.io/badge/3D%20Twin-Nellore%20GIS-0369A1?style=for-the-badge&logo=mapbox&logoColor=white" alt="Nellore 3D Digital Twin"/></a>
+  <a href="https://www.agriexpress.in/article/40/"><img src="https://img.shields.io/badge/Published-Agri%20Express%20Vol.02-15803D?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Published Paper"/></a>
   <a href="https://www.linkedin.com/in/neelam-akshit-vinay-b18554322"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.agriexpress.in/article/40/"><img src="https://img.shields.io/badge/Paper-Agri%20Express%20Vol.02-15803D?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Published Research"/></a>
-  <a href="mailto:akshitvinay4636@gmail.com"><img src="https://img.shields.io/badge/Email-akshitvinay4636%40gmail.com-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:akshitvinay4636@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
+---
+
+### About Me
+
+<table>
+<tr>
+<td width="118" align="center" valign="middle">
+  <img src="assets/logos/akshit-avatar.png" width="96" alt="N. Akshit Vinay"/>
+</td>
+<td valign="middle">
+  <strong>Geospatial Data Analyst &amp; Precision Agriculture Specialist</strong> — combining a <strong>B.Sc. (Hons.) in Agriculture</strong> (8.78 GPA, ICAR) with an <strong>M.Sc. in Remote Sensing &amp; GIS</strong> (10.0 CGPA, SHUATS) and research training at <strong>CSIR–NGRI Hyderabad</strong>.<br/><br/>
+  I turn satellite imagery, DEM hydrology, and relational SQL/Python datasets into clear, reproducible decisions for <strong>water risk, crop health, and rural infrastructure</strong>.
+</td>
+</tr>
+</table>
+
+---
+
+## 1. Data & Remote Sensing Case Studies
+
+> Following a decision-first structure: **Business Problem → Dataset → Quantified Findings → Recommendations & Limits**.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+  <h3 align="center">Agricultural Water Stress &amp; Crop Yield Analysis (India, 2000–2024)</h3>
+  <p align="center">
+    <a href="https://github.com/virahitvin8/Agricultural-Water-Stress-and-Crop-Yield-Analysis-India-2000-2024">
+      <img src="assets/previews/agri-water-preview.png" alt="India Cereal Yield vs Freshwater Stress 2000-2024" width="100%"/>
+    </a>
+  </p>
+  <ul>
+    <li><strong>Business Problem:</strong> Evaluate whether India's 25-year yield growth comes from input efficiency or unsustainable water &amp; NPK intensification vs. 9 peer economies.</li>
+    <li><strong>Data &amp; SQL:</strong> World Bank Open Data (250 panel rows, 1,768 observations) normalized in SQLite with ER schema, CTEs &amp; window functions.</li>
+    <li><strong>Key Findings:</strong> Cereal yield rose <strong>+58.8%</strong> (<code>2,287 → 3,632.5 kg/ha</code>), but fertilizer doubled (<strong>+106.9%</strong>), dropping NPK efficiency <strong>-23.2%</strong> under <strong>66.5%</strong> freshwater stress.</li>
+    <li><strong>Action:</strong> Shift from blanket NPK subsidies to Sentinel-2/UAV variable-rate prescriptions &amp; micro-irrigation across the 53.8% rainfed area.</li>
+  </ul>
+  <p align="center">
+    <a href="https://github.com/virahitvin8/Agricultural-Water-Stress-and-Crop-Yield-Analysis-India-2000-2024"><img src="https://img.shields.io/badge/Explore%20SQL%20%2B%20Python%20Case%20Study-0F766E?style=for-the-badge" alt="Explore Case Study"/></a>
+  </p>
+</td>
+<td width="50%" valign="top">
+  <h3 align="center">MNDWI Surface Water Mapping — Prayagraj (2024–2026)</h3>
+  <p align="center">
+    <a href="https://github.com/virahitvin8/MNDWI-Water-Mapping-Prayagraj-2024-2026-">
+      <img src="assets/previews/mndwi-preview.png" alt="MNDWI Surface Water Mapping Prayagraj 2024-2026" width="100%"/>
+    </a>
+  </p>
+  <ul>
+    <li><strong>Analytical Problem:</strong> Quantify multi-year pre- vs. post-monsoon surface water shrinkage at the Ganga–Yamuna confluence (Triveni Sangam, 5 km AOI).</li>
+    <li><strong>Data &amp; Stack:</strong> ESA Sentinel-2 L2A (10m, <code>&lt;5%</code> cloud filter), Google Earth Engine, QGIS 3.34, GeoTIFF &amp; CSV time-series validation.</li>
+    <li><strong>Key Findings:</strong> Pre-monsoon open water fell <strong>90.7%</strong> across three dry seasons (<code>9.37 → 3.08 → 0.87 sq km</code> from May 2024 to May 2026).</li>
+    <li><strong>Action:</strong> Establishes reproducible satellite water-budget baselines for seasonal riverfront, flood-onset &amp; basin drought alerts.</li>
+  </ul>
+  <p align="center">
+    <a href="https://github.com/virahitvin8/MNDWI-Water-Mapping-Prayagraj-2024-2026-"><img src="https://img.shields.io/badge/Explore%20Maps%20%26%20GEE%20Scripts-0284C7?style=for-the-badge" alt="Explore MNDWI"/></a>
+  </p>
+</td>
+</tr>
+</table>
+
+---
+
+## 2. Live GeoAI Platforms, WebGIS & Mobile Products
+
+<table>
+<tr>
+<td width="50%" valign="top">
+  <table>
+    <tr>
+      <td width="76" align="center"><img src="assets/logos/seva-gis-logo.png" width="64" alt="SEVA.GIS Logo"/></td>
+      <td>
+        <strong><a href="https://github.com/virahitvin8/seva-gis">SEVA.GIS — Spatial Evaluation &amp; Vegetation Analytics</a></strong><br/>
+        <code>TypeScript</code> · <code>Sentinel-1/2</code> · <code>Copernicus DEM</code> · <code>Android APK v4.7</code>
+      </td>
+    </tr>
+  </table>
+  Local-first GeoAI portal &amp; Android field app clipping live ESA Sentinel-2, Sentinel-1, 30m DEM, ISRIC SoilGrids &amp; Open-Meteo weather strictly to any user-drawn or GPS-walked farm polygon in <strong>English, Telugu &amp; Hindi</strong>.<br/>
+  <a href="https://sevagis.dpdns.org">Live Portal</a> · <a href="https://github.com/virahitvin8/seva-gis">Repository</a>
+</td>
+<td width="50%" valign="top">
+  <table>
+    <tr>
+      <td width="76" align="center"><img src="assets/logos/nellore-twin-logo.svg" width="64" alt="Nellore 3D Digital Twin Logo"/></td>
+      <td>
+        <strong><a href="https://github.com/virahitvin8/nellore-health-gis">Nellore &amp; Kovur — 3D Digital Twin &amp; Water Sentinel</a></strong><br/>
+        <code>Leaflet 2D</code> · <code>Mapbox GL 3D DEM</code> · <code>SCADA</code> · <code>ESRI Shapefiles</code>
+      </td>
+    </tr>
+  </table>
+  Dual-engine WebGIS mapping wet markets, drinking water pipelines, RO plants &amp; hospitals across Nellore Municipal Corporation &amp; Kovur Mandal, with breach-plume simulation &amp; downloadable <code>.shp</code> layers.<br/>
+  <a href="https://virahitvin8.github.io/nellore-health-gis/">Live 3D WebGIS</a> · <a href="https://github.com/virahitvin8/nellore-health-gis">Repository</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <table>
+    <tr>
+      <td width="76" align="center"><img src="assets/logos/crafty-gis-logo.svg" width="64" alt="CRAFTY GIS Logo"/></td>
+      <td>
+        <strong><a href="https://github.com/virahitvin8/crafty-gis">CRAFTY GIS — Geospatial &amp; ML Crop Surveillance</a></strong><br/>
+        <code>Python</code> · <code>Google Earth Engine</code> · <code>RF / CNN / LSTM</code>
+      </td>
+    </tr>
+  </table>
+  Multi-source satellite crop surveillance combining Sentinel Hub, Landsat &amp; MODIS time-series change detection, yield prediction, and automated PDF/GeoJSON/KML reporting.<br/>
+  <a href="https://github.com/virahitvin8/crafty-gis">Repository</a>
+</td>
+<td width="50%" valign="top">
+  <table>
+    <tr>
+      <td width="76" align="center"><img src="assets/logos/khetmap-logo.svg" width="64" alt="KhetMap Logo"/></td>
+      <td>
+        <strong><a href="https://github.com/virahitvin8/khetmap">KhetMap — Multilingual Farm Satellite PWA</a></strong><br/>
+        <code>TypeScript</code> · <code>Sentinel-2</code> · <code>Android PWA</code>
+      </td>
+    </tr>
+  </table>
+  Lightweight mobile-first satellite intelligence designed for Indian smallholder farmers — delivering field-boundary NDVI &amp; weather advisories in local languages with zero subscription.<br/>
+  <a href="https://github.com/virahitvin8/khetmap">Repository</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <table>
+    <tr>
+      <td width="76" align="center"><img src="assets/logos/krishi-drishti-logo.png" width="64" alt="Krishi Drishti Logo"/></td>
+      <td>
+        <strong><a href="https://github.com/virahitvin8/Krishi-Drishti">Krishi-Drishti — Mobile Crop Health Monitor</a></strong><br/>
+        <code>Flutter / Dart</code> · <code>FastAPI</code> · <code>PostgreSQL</code>
+      </td>
+    </tr>
+  </table>
+  Cross-platform mobile crop monitoring app built with Flutter &amp; FastAPI/PostgreSQL for rapid farmer field diagnostics.<br/>
+  <a href="https://github.com/virahitvin8/Krishi-Drishti">Repository</a>
+</td>
+<td width="50%" valign="top">
+  <table>
+    <tr>
+      <td width="76" align="center"><img src="assets/logos/avi-logo.png" width="64" alt="AVI Logo"/></td>
+      <td>
+        <strong><a href="https://github.com/virahitvin8/AVI">AVI — Voice-First Personal AI Mobile OS</a></strong><br/>
+        <code>TypeScript</code> · <code>React</code> · <code>Android</code>
+      </td>
+    </tr>
+  </table>
+  Voice-first personal AI mobile workspace and architecture studio engineered for hands-free daily productivity &amp; field workflows.<br/>
+  <a href="https://github.com/virahitvin8/AVI">Repository</a>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><strong>Preview: FarmHealth Satellite Crop Monitor Dashboard</strong> (click to expand)</summary>
+<br/>
 <p align="center">
-  <strong>M.Sc. Remote Sensing &amp; GIS (10.0 CGPA, SHUATS) &nbsp;·&nbsp; B.Sc. (Hons.) Agriculture (8.78 GPA, ICAR) &nbsp;·&nbsp; CSIR–NGRI Hyderabad Trained</strong>
+  <a href="https://github.com/virahitvin8/farmhealth">
+    <img src="assets/previews/farmhealth-preview.png" alt="FarmHealth Satellite Crop Monitor Dashboard" width="82%"/>
+  </a><br/>
+  <em><a href="https://github.com/virahitvin8/farmhealth">FarmHealth</a> — Real-time Sentinel-2 NDVI, terrain, soil &amp; pest-risk monitoring PWA.</em>
+</p>
+</details>
+
+---
+
+## 3. Technical & Domain Toolkit
+
+<p>
+  <strong>Data Analytics &amp; Databases:</strong><br/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge" alt="MATLAB"/>
+</p>
+
+<p>
+  <strong>Remote Sensing, GIS &amp; Web Mapping:</strong><br/>
+  <img src="https://img.shields.io/badge/QGIS%203.34-589632?style=for-the-badge&logo=qgis&logoColor=white" alt="QGIS"/>
+  <img src="https://img.shields.io/badge/ArcGIS%20%2F%20ArcMap-2C7AC3?style=for-the-badge&logo=esri&logoColor=white" alt="ArcGIS"/>
+  <img src="https://img.shields.io/badge/Google%20Earth%20Engine-34A853?style=for-the-badge&logo=google&logoColor=white" alt="GEE"/>
+  <img src="https://img.shields.io/badge/Sentinel--1%20%26%202-003247?style=for-the-badge" alt="Sentinel"/>
+  <img src="https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white" alt="Leaflet"/>
+  <img src="https://img.shields.io/badge/Mapbox%20GL-000000?style=for-the-badge&logo=mapbox&logoColor=white" alt="Mapbox"/>
+</p>
+
+<p>
+  <strong>Application Engineering &amp; Precision Agronomy:</strong><br/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
+  <img src="https://img.shields.io/badge/FastAPI-05998B?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/UAV%20NDVI%20Surveys-15803D?style=for-the-badge" alt="UAV"/>
+  <img src="https://img.shields.io/badge/NFT%20Hydroponics-0F766E?style=for-the-badge" alt="Hydroponics"/>
 </p>
 
 ---
 
-I connect **agronomy and soil science** with **satellite Earth observation, SQL/Python analytics, and GeoAI** — turning multi-source spatial & tabular data into clear operational decisions for water management, crop monitoring, and precision agriculture.
+## 4. Education, CSIR–NGRI Training, Experience & Research
 
-- **Current Focus:** Spatial data analytics (SQL + Python), Sentinel-1/2 & DEM hydrological modeling, and open-data GeoAI tools for Indian agriculture.
-- **Open To:** Geospatial Data Analyst, Remote Sensing & GIS Specialist, and Precision Agriculture / Agri-Tech Analytics roles.
-
----
-
-## Featured Data & Geospatial Case Studies
-
-Each repository below is structured around a concrete **problem**, **dataset**, **quantified findings**, and **actionable recommendations**.
-
-| Project | Problem & Context | Data & Stack | Key Findings & Outcome |
+| Period | Role / Program | Organization | Verified Outcomes |
 |---|---|---|---|
-| [**Agricultural Water Stress & Crop Yield Analysis — India (2000–2024)**](https://github.com/virahitvin8/Agricultural-Water-Stress-and-Crop-Yield-Analysis-India-2000-2024) | Evaluate whether India's 25-year yield gains come from input efficiency or freshwater & NPK intensification vs. 9 peer economies | **World Bank Open Data** (250 panel rows, 1,768 observations), **SQLite**, **SQL** (CTEs, window functions), **Python** (`pandas`, `matplotlib`) | Cereal yield rose **+58.8%** (`2,287 → 3,632.5 kg/ha`), but fertilizer doubled (**+106.9%**), cutting NPK efficiency **-23.2%** under **66.5%** freshwater stress |
-| [**MNDWI Surface Water Mapping — Prayagraj (2024–2026)**](https://github.com/virahitvin8/MNDWI-Water-Mapping-Prayagraj-2024-2026-) | Track pre- vs. post-monsoon open water dynamics across a 5 km AOI at the Ganga–Yamuna confluence (Triveni Sangam) | **Sentinel-2 L2A** (10m, `<5%` cloud), **Google Earth Engine**, **QGIS 3.34**, GeoTIFF / CSV time series | Quantified a **90.7% decline** in pre-monsoon surface water (`9.37 → 3.08 → 0.87 sq km` from May 2024 to May 2026) |
-| [**SEVA.GIS — Spatial Evaluation & Vegetation Analytics**](https://github.com/virahitvin8/seva-gis) | Give farmers & agronomists zero-hallucination, AOI-clipped satellite, soil & weather intelligence in English, Telugu & Hindi | **Sentinel-1/2**, **Copernicus GLO-30 DEM**, **ISRIC SoilGrids**, **Open-Meteo**, **TypeScript**, **Leaflet/MapLibre**, Android APK | Live at [sevagis.dpdns.org](https://sevagis.dpdns.org) & Android (`v4.7.0`), clipping live EO & soil data strictly to drawn or GPS-walked fields |
-| [**Nellore City & Kovur Mandal — 3D Digital Twin & Water Sentinel**](https://github.com/virahitvin8/nellore-health-gis) | Model urban drinking water pipelines, RO plants, wet markets & health infrastructure resilience in 2D/3D | **Leaflet 2D + Mapbox GL 3D DEM**, **Copernicus Sentinel-2**, **SCADA hydraulic plume sandbox**, **ESRI Shapefiles** | Live [WebGIS Twin](https://virahitvin8.github.io/nellore-health-gis/) with downloadable `.shp` layers, breach-plume simulation & QGIS loader |
-| [**CRAFTY GIS — Geospatial & ML Crop Surveillance**](https://github.com/virahitvin8/crafty-gis) | Unify multi-sensor satellite time series and ML crop-health models into exportable field intelligence | **Python**, **Google Earth Engine**, **Sentinel Hub / Landsat / MODIS**, Random Forest / CNN / LSTM | End-to-end change detection, yield analytics & automated PDF/GeoJSON/KML reporting |
-| [**Published Research — HCN Content in Sorghum**](https://www.agriexpress.in/article/40/) | Establish moisture-stress cyanogenic (HCN) thresholds for safe livestock sorghum forage & crop protection | Spectrophotometry, biochemical assays, field microplot trials (**ITM University**) | Peer-reviewed Lead Author in *Agri Express* (Vol. 02, E-ISSN: 2584-2498); defined `<200 ppm` safe forage guidelines |
+| **2025 – 2027** | **M.Sc. Remote Sensing &amp; GIS** | SHUATS, Prayagraj | **10.0 CGPA** (Sem III) — Earth observation, photogrammetry &amp; spatial process modeling |
+| **Jul 2026** | **Remote Sensing &amp; GIS Trainee** | CSIR–NGRI, Hyderabad | SRTM/Cartosat DEM watershed delineation (`450+ sq km`), 5th-order stream hierarchy, lineament &amp; 60m ERT aquifer mapping |
+| **Nov 2024 – Mar 2025** | **Marketing Intern** | Sid's Farm Pvt Ltd, Bangalore | Dairy product marketing strategy, customer outreach &amp; digital engagement |
+| **Aug 2024 – Nov 2024** | **Agro-Industrial Intern** | NSL Sugars Pvt Ltd, Bellary | Sugarcane nursery &amp; bud propagation, pest/disease scouting &amp; sustainable agronomy |
+| **Apr 2023** | **Drone Technology Intern** | AgriTech Innovations, Gwalior | UAV multispectral grid flights (NDVI/NDRE/SAVI) cutting input waste by **22%** |
+| **2021 – 2025** | **B.Sc. (Hons.) Agriculture** *(ICAR)* | ITM University, Gwalior | **8.78 GPA** · Lead Author in *Agri Express* ([Vol. 02, Art. V02I01.13](https://www.agriexpress.in/article/40/)): *"Unlocking Potential of HCN Content in Sorghum"* (`<200 ppm` forage safety) |
 
 ---
 
-## Technical & Domain Stack
-
-| Domain | Tools, Technologies & Methods |
-|---|---|
-| **Data Analytics & SQL** | SQL (SQLite, PostgreSQL, Window Functions, CTEs, Relational Modeling), Python (`pandas`, `numpy`, `matplotlib`), MATLAB |
-| **Remote Sensing & GIS** | ArcGIS / ArcMap, QGIS 3.34, Google Earth Engine, Sentinel-1 SAR & Sentinel-2 MSI, Landsat-8, SRTM & Copernicus DEM, Watershed & Lineament Analysis |
-| **WebGIS & Apps** | TypeScript, React, Leaflet, Mapbox GL JS, MapLibre GL, Flutter / Dart, FastAPI |
-| **Agronomy & Precision Ag** | UAV Multispectral Surveys (NDVI, NDRE, SAVI), Closed-Loop NFT Hydroponics (90% water savings), Soil & Organic Certification Diagnostics |
-
----
-
-## Education, Research Training & Experience
-
-| Period | Role / Program | Organization | Key Highlights |
-|---|---|---|---|
-| **2025 – 2027** | **M.Sc. Remote Sensing & GIS** | SHUATS, Prayagraj | **10.0 CGPA** (Sem III) — Earth observation, photogrammetry & spatial modeling |
-| **Jul 2026** | **Remote Sensing & GIS Trainee** | CSIR–NGRI, Hyderabad | DEM watershed delineation (450+ km²), slope/aspect, subsurface lineament & ERT mapping in ArcGIS & MATLAB |
-| **Nov 2024 – Mar 2025** | **Marketing Intern** | Sid's Farm Pvt Ltd, Bangalore | Dairy product marketing analytics, customer outreach & digital engagement |
-| **Aug 2024 – Nov 2024** | **Agro-Industrial Intern** | NSL Sugars Pvt Ltd, Bellary | Sugarcane nursery propagation, pest/disease inspection & sustainable field practices |
-| **Apr 2023** | **Drone Technology Intern** | AgriTech Innovations, Gwalior | UAV multispectral flight planning & crop-health stress zoning |
-| **2021 – 2025** | **B.Sc. (Hons.) Agriculture** | ITM University, Gwalior *(ICAR)* | **8.78 GPA** — Agronomy, soil science, hydroponics (`ANGRAU` & `ITM`) & published Sorghum research |
-
----
+## 5. GitHub Activity & Language Footprint
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=virahitvin8&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=14B8A6&text_color=E2E8F0" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=virahitvin8&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" height="165" alt="Top Languages" />
+  <img src="assets/github-stats.svg" width="49%" alt="N. Akshit Vinay GitHub Activity & Research Snapshot"/>
+  <img src="assets/top-languages.svg" width="49%" alt="N. Akshit Vinay Most Used Languages"/>
 </p>
 
 <p align="center">
-  <strong>Languages:</strong> Telugu (Native) · English · Hindi · Tamil · Kannada
+  <strong>Spoken Languages:</strong> Telugu (Native) · English · Hindi · Tamil · Kannada<br/>
+  <sub>Full interactive portfolio &amp; certificates at <a href="https://virahitvin8.github.io">virahitvin8.github.io</a></sub>
 </p>
