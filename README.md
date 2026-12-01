@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero-banner.svg" alt="N. Akshit Vinay — Geospatial Data Analyst, Remote Sensing & GIS, Precision Agriculture" width="100%"/>
+  <img src="assets/solar-system-banner.gif" alt="N. Akshit Vinay — Animated Solar System & Earth Observation Portfolio Banner" width="100%"/>
 </div>
 
 <p align="center">
