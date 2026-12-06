@@ -13,11 +13,11 @@
 
     <circle cx="34" cy="112" r="5" fill="#F59E0B"/>
     <text x="48" y="117" fill="#C9D1D9">Total Stars Earned:</text>
-    <text x="242" y="117" text-anchor="end" fill="#FFFFFF" font-weight="700">13</text>
+    <text x="242" y="117" text-anchor="end" fill="#FFFFFF" font-weight="700">16</text>
 
     <circle cx="34" cy="145" r="5" fill="#38BDF8"/>
     <text x="48" y="150" fill="#C9D1D9">Total Commits (1Y):</text>
-    <text x="242" y="150" text-anchor="end" fill="#FFFFFF" font-weight="700">328</text>
+    <text x="242" y="150" text-anchor="end" fill="#FFFFFF" font-weight="700">343</text>
 
     <circle cx="34" cy="174" r="5" fill="#A78BFA"/>
     <text x="48" y="179" fill="#C9D1D9">Pull Requests Merged:</text>
