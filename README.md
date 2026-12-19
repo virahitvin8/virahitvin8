@@ -189,22 +189,178 @@
 </p>
 </details>
 
-### Additional Public Repositories (Latest First)
+### Creative Repositories
 
-| Repository | Stack | Summary | Links |
-|---|---|---|---|
-| **sky4all** | `JavaScript` | Open-source AI desktop &amp; mobile agent for Windows, macOS, Linux &amp; Android (Voice + Vision + Offline) | [Live](https://virahitvin8.github.io/sky4all/) · [Repo](https://github.com/virahitvin8/sky4all) |
-| **register** | `JavaScript` | `.is-a.dev` developer subdomain registry | [Site](https://is-a.dev) · [Repo](https://github.com/virahitvin8/register) |
-| **MindBlowing** | `Python` | Open-source Linux Audio, Psychedelic Visuals, Video Enhancement &amp; Reactive Lighting stack | [Repo](https://github.com/virahitvin8/MindBlowing) |
-| **SpectraDesk** | `TypeScript` | Assignment &amp; academic submission portal | [Live](https://virahitvin8.github.io/SpectraDesk/) · [Repo](https://github.com/virahitvin8/SpectraDesk) |
-| **StepGuide-Studio** | `Python` | Cross-platform step-by-step guide recorder &amp; visual tutorial editor (PDF, DOCX, PPTX, HTML, Markdown) | [Repo](https://github.com/virahitvin8/StepGuide-Studio) |
-| **is-a.bot** | `JavaScript` | `.is-a.bot` subdomain registry for bots &amp; agents | [Site](https://is-a.bot) · [Repo](https://github.com/virahitvin8/is-a.bot) |
-| **photolink** | `TypeScript` | Invisible photo-to-video link PWA with LSB steganography, camera scanner &amp; IndexedDB storage | [Repo](https://github.com/virahitvin8/photolink) |
-| **agri_gis_studio** | `HTML` | AI Agriculture GIS Web Application &amp; Remote Sensing Studio | [Repo](https://github.com/virahitvin8/agri_gis_studio) |
-| **QuanScan** | `TypeScript` | Quantity scanning web &amp; mobile app | [Repo](https://github.com/virahitvin8/QuanScan) |
-| **milk-tray-scan** | `Dart` | AI-powered real-time milk packet counter for Android using on-device ML Kit | [Repo](https://github.com/virahitvin8/milk-tray-scan) |
-| **mobile-agriculture-assistant** | `TypeScript` | Mobile Agriculture Assistant app | [Repo](https://github.com/virahitvin8/mobile-agriculture-assistant) |
-| **maharaja-bharat-odyssey** | `TypeScript` | Open-source dynamic OpenStreetMap Indian 3D Platformer | [Repo](https://github.com/virahitvin8/maharaja-bharat-odyssey) |
+<table>
+<tr>
+<td width="50%" valign="top">
+  <table>
+    <tr>
+      <td width="76" align="center"><img src="assets/logos/sky4all-logo.svg" width="64" alt="Sky4All Logo"/></td>
+      <td>
+        <strong><a href="https://github.com/virahitvin8/sky4all">Sky4All — Cross-Platform AI Desktop &amp; Mobile Agent</a></strong><br/>
+        <code>JavaScript</code> · <code>Voice + Vision</code> · <code>Offline Agent</code>
+      </td>
+    </tr>
+  </table>
+  Open-source AI desktop &amp; mobile agent for Windows, macOS, Linux, and Android supporting voice, vision, and offline execution.<br/>
+  <a href="https://virahitvin8.github.io/sky4all/">Live Site</a> · <a href="https://github.com/virahitvin8/sky4all">Repository</a>
+</td>
+<td width="50%" valign="top">
+  <table>
+    <tr>
+      <td width="76" align="center"><img src="assets/logos/register-logo.svg" width="64" alt="is-a.dev Register Logo"/></td>
+      <td>
+        <strong><a href="https://github.com/virahitvin8/register">register — Free <code>.is-a.dev</code> Subdomain Registry</a></strong><br/>
+        <code>JavaScript</code> · <code>DNS</code> · <code>Developer Tools</code>
+      </td>
+    </tr>
+  </table>
+  Community-maintained developer subdomain service to grab and manage custom <code>.is-a.dev</code> domains for portfolios and projects.<br/>
+  <a href="https://is-a.dev">Live Site</a> · <a href="https://github.com/virahitvin8/register">Repository</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <table>
+    <tr>
+      <td width="76" align="center"><img src="assets/logos/mindblowing-logo.svg" width="64" alt="MindBlowing Logo"/></td>
+      <td>
+        <strong><a href="https://github.com/virahitvin8/MindBlowing">MindBlowing — Linux Audio, Visuals &amp; Lighting Stack</a></strong><br/>
+        <code>Python</code> · <code>Audio DSP</code> · <code>Reactive Lighting</code>
+      </td>
+    </tr>
+  </table>
+  Open-source Linux audio, psychedelic visuals, video enhancement, and reactive lighting stack with Blueprint submodules, conflict checker, and interactive Stack Builder.<br/>
+  <a href="https://github.com/virahitvin8/MindBlowing">Repository</a>
+</td>
+<td width="50%" valign="top">
+  <table>
+    <tr>
+      <td width="76" align="center"><img src="assets/logos/spectradesk-logo.svg" width="64" alt="SpectraDesk Logo"/></td>
+      <td>
+        <strong><a href="https://github.com/virahitvin8/SpectraDesk">SpectraDesk — Academic Assignment Portal</a></strong><br/>
+        <code>TypeScript</code> · <code>React</code> · <code>Web Portal</code>
+      </td>
+    </tr>
+  </table>
+  Structured assignment and submission workspace built for clean student workflows and rapid academic reviews.<br/>
+  <a href="https://virahitvin8.github.io/SpectraDesk/">Live Portal</a> · <a href="https://github.com/virahitvin8/SpectraDesk">Repository</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <table>
+    <tr>
+      <td width="76" align="center"><img src="assets/logos/stepguide-logo.svg" width="64" alt="StepGuide Studio Logo"/></td>
+      <td>
+        <strong><a href="https://github.com/virahitvin8/StepGuide-Studio">StepGuide-Studio — Visual Tutorial &amp; Guide Recorder</a></strong><br/>
+        <code>Python</code> · <code>PDF / DOCX / PPTX</code> · <code>Desktop</code>
+      </td>
+    </tr>
+  </table>
+  Cross-platform desktop step-by-step guide recorder and visual tutorial editor exporting cleanly to PDF, DOCX, PPTX, HTML, and Markdown.<br/>
+  <a href="https://github.com/virahitvin8/StepGuide-Studio">Repository</a>
+</td>
+<td width="50%" valign="top">
+  <table>
+    <tr>
+      <td width="76" align="center"><img src="assets/logos/isabot-logo.svg" width="64" alt="is-a.bot Logo"/></td>
+      <td>
+        <strong><a href="https://github.com/virahitvin8/is-a.bot">is-a.bot — Subdomain Registry for AI Agents &amp; Bots</a></strong><br/>
+        <code>JavaScript</code> · <code>DNS</code> · <code>Automation</code>
+      </td>
+    </tr>
+  </table>
+  Open subdomain registry enabling developers to claim and route custom <code>.is-a.bot</code> domains for bots and AI services.<br/>
+  <a href="https://is-a.bot">Live Site</a> · <a href="https://github.com/virahitvin8/is-a.bot">Repository</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <table>
+    <tr>
+      <td width="76" align="center"><img src="assets/logos/photolink-logo.svg" width="64" alt="PhotoLink Logo"/></td>
+      <td>
+        <strong><a href="https://github.com/virahitvin8/photolink">PhotoLink — Steganographic Photo-to-Video Link PWA</a></strong><br/>
+        <code>TypeScript</code> · <code>LSB Steganography</code> · <code>IndexedDB</code>
+      </td>
+    </tr>
+  </table>
+  Invisible photo-to-video link app embedding media links inside images using LSB steganography with a built-in camera scanner and IndexedDB storage.<br/>
+  <a href="https://github.com/virahitvin8/photolink">Repository</a>
+</td>
+<td width="50%" valign="top">
+  <table>
+    <tr>
+      <td width="76" align="center"><img src="assets/logos/agrigis-logo.svg" width="64" alt="Agri GIS Studio Logo"/></td>
+      <td>
+        <strong><a href="https://github.com/virahitvin8/agri_gis_studio">agri_gis_studio — AI Agriculture GIS &amp; Remote Sensing Studio</a></strong><br/>
+        <code>HTML</code> · <code>WebGIS</code> · <code>Remote Sensing</code>
+      </td>
+    </tr>
+  </table>
+  Browser-based AI agriculture GIS web application and remote sensing studio for field visualization and spatial exploration.<br/>
+  <a href="https://github.com/virahitvin8/agri_gis_studio">Repository</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <table>
+    <tr>
+      <td width="76" align="center"><img src="assets/logos/quanscan-logo.svg" width="64" alt="QuanScan Logo"/></td>
+      <td>
+        <strong><a href="https://github.com/virahitvin8/QuanScan">QuanScan — Quantity Scanning App</a></strong><br/>
+        <code>TypeScript</code> · <code>Mobile / Web</code> · <code>Vision</code>
+      </td>
+    </tr>
+  </table>
+  Fast quantity scanning application built to streamline field and inventory item counting workflows.<br/>
+  <a href="https://github.com/virahitvin8/QuanScan">Repository</a>
+</td>
+<td width="50%" valign="top">
+  <table>
+    <tr>
+      <td width="76" align="center"><img src="assets/logos/milktray-logo.svg" width="64" alt="Milk Tray Scan Logo"/></td>
+      <td>
+        <strong><a href="https://github.com/virahitvin8/milk-tray-scan">milk-tray-scan — Real-Time Milk Packet Counter</a></strong><br/>
+        <code>Dart / Flutter</code> · <code>On-Device ML Kit</code> · <code>Android</code>
+      </td>
+    </tr>
+  </table>
+  AI-powered real-time milk packet counter for Android using on-device ML Kit for serverless object detection.<br/>
+  <a href="https://github.com/virahitvin8/milk-tray-scan">Repository</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <table>
+    <tr>
+      <td width="76" align="center"><img src="assets/logos/mobileagri-logo.svg" width="64" alt="Mobile Agriculture Assistant Logo"/></td>
+      <td>
+        <strong><a href="https://github.com/virahitvin8/mobile-agriculture-assistant">mobile-agriculture-assistant — Mobile Farm Assistant</a></strong><br/>
+        <code>TypeScript</code> · <code>Mobile</code> · <code>AgriTech</code>
+      </td>
+    </tr>
+  </table>
+  Mobile agriculture assistant delivering field-ready agronomy tools and crop guidance for farmers.<br/>
+  <a href="https://github.com/virahitvin8/mobile-agriculture-assistant">Repository</a>
+</td>
+<td width="50%" valign="top">
+  <table>
+    <tr>
+      <td width="76" align="center"><img src="assets/logos/maharaja-logo.svg" width="64" alt="Maharaja Bharat Odyssey Logo"/></td>
+      <td>
+        <strong><a href="https://github.com/virahitvin8/maharaja-bharat-odyssey">maharaja-bharat-odyssey — Dynamic OSM 3D Platformer</a></strong><br/>
+        <code>TypeScript</code> · <code>3D Web</code> · <code>OpenStreetMap</code>
+      </td>
+    </tr>
+  </table>
+  Open-source dynamic OpenStreetMap Indian 3D platformer blending real-world map geometry with interactive gameplay.<br/>
+  <a href="https://github.com/virahitvin8/maharaja-bharat-odyssey">Repository</a>
+</td>
+</tr>
+</table>
 
 ---
 
