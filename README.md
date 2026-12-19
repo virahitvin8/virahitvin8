@@ -189,6 +189,23 @@
 </p>
 </details>
 
+### Additional Public Repositories (Latest First)
+
+| Repository | Stack | Summary | Links |
+|---|---|---|---|
+| **sky4all** | `JavaScript` | Open-source AI desktop &amp; mobile agent for Windows, macOS, Linux &amp; Android (Voice + Vision + Offline) | [Live](https://virahitvin8.github.io/sky4all/) · [Repo](https://github.com/virahitvin8/sky4all) |
+| **register** | `JavaScript` | `.is-a.dev` developer subdomain registry | [Site](https://is-a.dev) · [Repo](https://github.com/virahitvin8/register) |
+| **MindBlowing** | `Python` | Open-source Linux Audio, Psychedelic Visuals, Video Enhancement &amp; Reactive Lighting stack | [Repo](https://github.com/virahitvin8/MindBlowing) |
+| **SpectraDesk** | `TypeScript` | Assignment &amp; academic submission portal | [Live](https://virahitvin8.github.io/SpectraDesk/) · [Repo](https://github.com/virahitvin8/SpectraDesk) |
+| **StepGuide-Studio** | `Python` | Cross-platform step-by-step guide recorder &amp; visual tutorial editor (PDF, DOCX, PPTX, HTML, Markdown) | [Repo](https://github.com/virahitvin8/StepGuide-Studio) |
+| **is-a.bot** | `JavaScript` | `.is-a.bot` subdomain registry for bots &amp; agents | [Site](https://is-a.bot) · [Repo](https://github.com/virahitvin8/is-a.bot) |
+| **photolink** | `TypeScript` | Invisible photo-to-video link PWA with LSB steganography, camera scanner &amp; IndexedDB storage | [Repo](https://github.com/virahitvin8/photolink) |
+| **agri_gis_studio** | `HTML` | AI Agriculture GIS Web Application &amp; Remote Sensing Studio | [Repo](https://github.com/virahitvin8/agri_gis_studio) |
+| **QuanScan** | `TypeScript` | Quantity scanning web &amp; mobile app | [Repo](https://github.com/virahitvin8/QuanScan) |
+| **milk-tray-scan** | `Dart` | AI-powered real-time milk packet counter for Android using on-device ML Kit | [Repo](https://github.com/virahitvin8/milk-tray-scan) |
+| **mobile-agriculture-assistant** | `TypeScript` | Mobile Agriculture Assistant app | [Repo](https://github.com/virahitvin8/mobile-agriculture-assistant) |
+| **maharaja-bharat-odyssey** | `TypeScript` | Open-source dynamic OpenStreetMap Indian 3D Platformer | [Repo](https://github.com/virahitvin8/maharaja-bharat-odyssey) |
+
 ---
 
 ## 3. Technical & Domain Toolkit
