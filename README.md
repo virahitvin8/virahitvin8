@@ -196,7 +196,7 @@
 <td width="50%" valign="top">
   <table>
     <tr>
-      <td width="76" align="center"><img src="assets/logos/sky4all-logo.svg" width="64" alt="Sky4All Logo"/></td>
+      <td width="76" align="center"><img src="assets/logos/sky4all-logo.png" width="64" alt="Sky4All Logo"/></td>
       <td>
         <strong><a href="https://github.com/virahitvin8/sky4all">Sky4All — Cross-Platform AI Desktop &amp; Mobile Agent</a></strong><br/>
         <code>JavaScript</code> · <code>Voice + Vision</code> · <code>Offline Agent</code>
@@ -209,7 +209,7 @@
 <td width="50%" valign="top">
   <table>
     <tr>
-      <td width="76" align="center"><img src="assets/logos/register-logo.svg" width="64" alt="is-a.dev Register Logo"/></td>
+      <td width="76" align="center"><img src="assets/logos/register-logo.png" width="64" alt="is-a.dev Register Logo"/></td>
       <td>
         <strong><a href="https://github.com/virahitvin8/register">register — Free <code>.is-a.dev</code> Subdomain Registry</a></strong><br/>
         <code>JavaScript</code> · <code>DNS</code> · <code>Developer Tools</code>
@@ -224,7 +224,7 @@
 <td width="50%" valign="top">
   <table>
     <tr>
-      <td width="76" align="center"><img src="assets/logos/mindblowing-logo.svg" width="64" alt="MindBlowing Logo"/></td>
+      <td width="76" align="center"><img src="assets/logos/mindblowing-logo.png" width="64" alt="MindBlowing Logo"/></td>
       <td>
         <strong><a href="https://github.com/virahitvin8/MindBlowing">MindBlowing — Linux Audio, Visuals &amp; Lighting Stack</a></strong><br/>
         <code>Python</code> · <code>Audio DSP</code> · <code>Reactive Lighting</code>
@@ -237,7 +237,7 @@
 <td width="50%" valign="top">
   <table>
     <tr>
-      <td width="76" align="center"><img src="assets/logos/spectradesk-logo.svg" width="64" alt="SpectraDesk Logo"/></td>
+      <td width="76" align="center"><img src="assets/logos/spectradesk-logo.png" width="64" alt="SpectraDesk Logo"/></td>
       <td>
         <strong><a href="https://github.com/virahitvin8/SpectraDesk">SpectraDesk — Academic Assignment Portal</a></strong><br/>
         <code>TypeScript</code> · <code>React</code> · <code>Web Portal</code>
@@ -252,7 +252,7 @@
 <td width="50%" valign="top">
   <table>
     <tr>
-      <td width="76" align="center"><img src="assets/logos/stepguide-logo.svg" width="64" alt="StepGuide Studio Logo"/></td>
+      <td width="76" align="center"><img src="assets/logos/stepguide-logo.png" width="64" alt="StepGuide Studio Logo"/></td>
       <td>
         <strong><a href="https://github.com/virahitvin8/StepGuide-Studio">StepGuide-Studio — Visual Tutorial &amp; Guide Recorder</a></strong><br/>
         <code>Python</code> · <code>PDF / DOCX / PPTX</code> · <code>Desktop</code>
@@ -321,7 +321,7 @@
 <td width="50%" valign="top">
   <table>
     <tr>
-      <td width="76" align="center"><img src="assets/logos/milktray-logo.svg" width="64" alt="Milk Tray Scan Logo"/></td>
+      <td width="76" align="center"><img src="assets/logos/milktray-logo.png" width="64" alt="Milk Tray Scan Logo"/></td>
       <td>
         <strong><a href="https://github.com/virahitvin8/milk-tray-scan">milk-tray-scan — Real-Time Milk Packet Counter</a></strong><br/>
         <code>Dart / Flutter</code> · <code>On-Device ML Kit</code> · <code>Android</code>
@@ -371,6 +371,8 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
   <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge" alt="MATLAB"/>
@@ -384,14 +386,21 @@
   <img src="https://img.shields.io/badge/Sentinel--1%20%26%202-003247?style=for-the-badge" alt="Sentinel"/>
   <img src="https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white" alt="Leaflet"/>
   <img src="https://img.shields.io/badge/Mapbox%20GL-000000?style=for-the-badge&logo=mapbox&logoColor=white" alt="Mapbox"/>
+  <img src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=for-the-badge&logo=openstreetmap&logoColor=black" alt="OpenStreetMap"/>
 </p>
 
 <p>
-  <strong>Application Engineering &amp; Precision Agronomy:</strong><br/>
+  <strong>Application Engineering, Media &amp; AI Systems:</strong><br/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/Capacitor%208-119EFF?style=for-the-badge&logo=capacitor&logoColor=white" alt="Capacitor"/>
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
   <img src="https://img.shields.io/badge/FastAPI-05998B?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white" alt="WebRTC"/>
+  <img src="https://img.shields.io/badge/ML%20Kit-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="ML Kit"/>
+  <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg"/>
   <img src="https://img.shields.io/badge/UAV%20NDVI%20Surveys-15803D?style=for-the-badge" alt="UAV"/>
   <img src="https://img.shields.io/badge/NFT%20Hydroponics-0F766E?style=for-the-badge" alt="Hydroponics"/>
 </p>
