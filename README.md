@@ -78,6 +78,21 @@
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+  <table>
+    <tr>
+      <td width="76" align="center"><img src="assets/logos/familyplayer-logo.png" width="64" alt="FamilyPlayer Logo"/></td>
+      <td>
+        <strong><a href="https://github.com/virahitvin8/chitram-family-app">FamilyPlayer — Private Family Media, Live TV, Chat &amp; Games</a></strong><br/>
+        <code>React</code> · <code>TypeScript</code> · <code>Supabase</code> · <code>Capacitor 8</code> · <code>Android APK / iOS IPA / PWA</code>
+      </td>
+    </tr>
+  </table>
+  One private place for the whole family to watch, talk, play, read, and find each other — featuring Live TV with live channel status, YouTube &amp; Shorts, Family Vault, Telugu/Hindi/English News, bilingual Fun Hub games (Chess, Ludo, Sudoku, Trivia), 6-digit TV Connect casting, and automatic OTA updates.<br/>
+  <a href="https://virahitvin8.github.io/chitram-family-app/">Live Web PWA</a> · <a href="https://github.com/virahitvin8/chitram-family-app/releases/latest/download/FamilyPlayer.apk">Android APK</a> · <a href="https://github.com/virahitvin8/chitram-family-app/releases/latest/download/FamilyPlayer-iOS-Unsigned.ipa">iOS IPA</a> · <a href="https://github.com/virahitvin8/chitram-family-app">Repository</a>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
   <table>
     <tr>
